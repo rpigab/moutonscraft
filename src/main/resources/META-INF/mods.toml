@@ -9,12 +9,12 @@ license="All Rights Reserved"
 #clientSideOnly=true #optional, default=false
 
 [[mods]]
-modId="examplemod"
+modId="moutonscraft"
 version="1.0.0"
 displayName="Example Mod"
 #updateJSONURL="https://example.com/updates.json" #optional
 #displayURL="https://example.com/" #optional
-#logoFile="examplemod.png" #optional
+#logoFile="moutonscraft.png" #optional
 #credits="" #optional
 authors="YourNameHere, OtherNameHere" #optional
 #displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
@@ -22,14 +22,14 @@ authors="YourNameHere, OtherNameHere" #optional
 description='''Example mod description.
 Newline characters can be used like this, and rendered on the mods screen properly.'''
 
-[[dependencies.examplemod]] #recommended
+[[dependencies.moutonscraft]] #recommended
     modId="forge"
     mandatory=true
     versionRange="[64,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.examplemod]] #recommended
+[[dependencies.moutonscraft]] #recommended
     modId="minecraft"
     mandatory=true
     versionRange="[26.1.2,26.2,)"
