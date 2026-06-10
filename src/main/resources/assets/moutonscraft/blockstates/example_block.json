@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "moutonscraft:block/example_block"
+    }
+  }
+}
