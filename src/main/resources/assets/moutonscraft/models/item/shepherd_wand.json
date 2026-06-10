@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "moutonscraft:item/shepherd_wand"
+  }
+}

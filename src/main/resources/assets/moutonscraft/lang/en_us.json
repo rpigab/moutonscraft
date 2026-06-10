@@ -1,0 +1,13 @@
+{
+  "itemGroup.moutonscraft": "MoutonsCraft",
+  "item.moutonscraft.shepherd_wand": "Shepherd's Magic Wand",
+  "item.moutonscraft.example_item": "Example Item",
+  "block.moutonscraft.example_block": "Example Block",
+  "entity.moutonscraft.sheep_control_spell": "Sheep Control Spell",
+  "key.category.moutonscraft.controls": "MoutonsCraft",
+  "key.moutonscraft.sheep_forward": "Sheep Forward",
+  "key.moutonscraft.sheep_back": "Sheep Backward",
+  "key.moutonscraft.sheep_left": "Sheep Left",
+  "key.moutonscraft.sheep_right": "Sheep Right",
+  "key.moutonscraft.sheep_release": "Release Sheep Control"
+}

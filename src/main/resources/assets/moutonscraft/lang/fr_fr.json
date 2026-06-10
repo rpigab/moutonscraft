@@ -1,0 +1,13 @@
+{
+  "itemGroup.moutonscraft": "MoutonsCraft",
+  "item.moutonscraft.shepherd_wand": "Baguette magique du berger",
+  "item.moutonscraft.example_item": "Objet d'exemple",
+  "block.moutonscraft.example_block": "Bloc d'exemple",
+  "entity.moutonscraft.sheep_control_spell": "Sort de contrôle de mouton",
+  "key.category.moutonscraft.controls": "MoutonsCraft",
+  "key.moutonscraft.sheep_forward": "Mouton en avant",
+  "key.moutonscraft.sheep_back": "Mouton en arrière",
+  "key.moutonscraft.sheep_left": "Mouton à gauche",
+  "key.moutonscraft.sheep_right": "Mouton à droite",
+  "key.moutonscraft.sheep_release": "Relâcher le contrôle du mouton"
+}

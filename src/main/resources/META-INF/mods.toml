@@ -11,16 +11,17 @@ license="All Rights Reserved"
 [[mods]]
 modId="moutonscraft"
 version="1.0.0"
-displayName="Example Mod"
+displayName="MoutonsCraft"
 #updateJSONURL="https://example.com/updates.json" #optional
 #displayURL="https://example.com/" #optional
 #logoFile="moutonscraft.png" #optional
 #credits="" #optional
-authors="YourNameHere, OtherNameHere" #optional
+authors="rpigab" #optional
 #displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
 
-description='''Example mod description.
-Newline characters can be used like this, and rendered on the mods screen properly.'''
+description='''MoutonsCraft permet de contrôler les moutons.
+Craftez la baguette magique du berger, lancez le sort de contrôle sur un mouton,
+puis dirigez-le avec les touches IJKL. Relâchez le contrôle avec la touche O.'''
 
 [[dependencies.moutonscraft]] #recommended
     modId="forge"

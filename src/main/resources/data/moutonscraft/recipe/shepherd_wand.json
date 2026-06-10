@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:diamond",
+    "S": "minecraft:stick",
+    "F": "minecraft:feather",
+    "W": "#minecraft:wool"
+  },
+  "pattern": [
+    " D ",
+    "WSW",
+    " F "
+  ],
+  "result": {
+    "id": "moutonscraft:shepherd_wand"
+  }
+}
