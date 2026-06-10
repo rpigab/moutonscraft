@@ -24,3 +24,9 @@ run
 # Files from Forge MDK
 forge_README.txt
 forge*changelog.txt
+
+# Gradle wrapper
+/gradle/wrapper/gradle-wrapper.jar
+/gradle/wrapper/gradle-wrapper.properties
+/gradlew
+/gradlew.bat
